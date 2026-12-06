@@ -625,8 +625,8 @@
   <circle cx="326" cy="382" r="3.5" fill="hsl(92.4, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.BlazorJS] 1 commit(s) here</title></circle>
   <circle cx="326" cy="382" r="3.5" fill="hsl(97.3, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.NexStar] 1 commit(s) here</title></circle>
   <circle cx="326" cy="382" r="3.5" fill="hsl(145.9, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.SpawnJS.BrowserExtension] 1 commit(s) here</title></circle>
-  <circle cx="326" cy="382" r="3.5" fill="hsl(77.8, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.SpawnJS.Cryptography] 1 commit(s) here</title></circle>
   <circle cx="326" cy="382" r="3.5" fill="hsl(180.0, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.BlazorJS.NexStar] 1 commit(s) here</title></circle>
+  <circle cx="326" cy="382" r="3.5" fill="hsl(77.8, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.SpawnJS.Cryptography] 1 commit(s) here</title></circle>
   <circle cx="326" cy="382" r="3.5" fill="hsl(121.6, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.SpawnJS.RazorRenderer] 1 commit(s) here</title></circle>
   <circle cx="326" cy="382" r="3.5" fill="hsl(184.9, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.SpawnJS.TangoADB] 1 commit(s) here</title></circle>
   <circle cx="326" cy="388" r="3.5" fill="hsl(14.6, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU] 1 commit(s) here</title></circle>

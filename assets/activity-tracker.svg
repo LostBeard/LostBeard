@@ -55,12 +55,6 @@
   <text x="928" y="620" class="text" text-anchor="middle">12/10</text>
   <line x1="60" y1="50" x2="60" y2="600" class="axis-line" />
   <line x1="60" y1="600" x2="960" y2="600" class="axis-line" />
-  <circle cx="78" cy="390" r="3.5" fill="hsl(14.6, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU] 1 commit(s) here</title></circle>
-  <circle cx="78" cy="392" r="3.5" fill="hsl(9.7, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.Codecs] 1 commit(s) here</title></circle>
-  <circle cx="78" cy="394" r="3.5" fill="hsl(14.6, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU] 1 commit(s) here</title></circle>
-  <circle cx="80" cy="424" r="3.5" fill="hsl(14.6, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU] 1 commit(s) here</title></circle>
-  <circle cx="80" cy="426" r="4.0" fill="hsl(9.7, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.Codecs] 2 commit(s) here</title></circle>
-  <circle cx="82" cy="454" r="3.5" fill="hsl(14.6, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU] 1 commit(s) here</title></circle>
   <circle cx="86" cy="522" r="3.5" fill="hsl(14.6, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU] 1 commit(s) here</title></circle>
   <circle cx="86" cy="530" r="3.5" fill="hsl(14.6, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU] 1 commit(s) here</title></circle>
   <circle cx="86" cy="532" r="3.5" fill="hsl(9.7, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.Codecs] 1 commit(s) here</title></circle>
@@ -233,8 +227,8 @@
   <circle cx="170" cy="382" r="3.5" fill="hsl(97.3, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.BlazorJS] 1 commit(s) here</title></circle>
   <circle cx="170" cy="382" r="3.5" fill="hsl(102.2, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.NexStar] 1 commit(s) here</title></circle>
   <circle cx="170" cy="382" r="3.5" fill="hsl(141.1, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.SpawnJS.BrowserExtension] 1 commit(s) here</title></circle>
-  <circle cx="170" cy="382" r="3.5" fill="hsl(77.8, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.SpawnJS.Cryptography] 1 commit(s) here</title></circle>
   <circle cx="170" cy="382" r="3.5" fill="hsl(175.1, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.BlazorJS.NexStar] 1 commit(s) here</title></circle>
+  <circle cx="170" cy="382" r="3.5" fill="hsl(77.8, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.SpawnJS.Cryptography] 1 commit(s) here</title></circle>
   <circle cx="170" cy="382" r="3.5" fill="hsl(82.7, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.SpawnJS.RazorRenderer] 1 commit(s) here</title></circle>
   <circle cx="170" cy="382" r="3.5" fill="hsl(180.0, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.SpawnJS.TangoADB] 1 commit(s) here</title></circle>
   <circle cx="172" cy="388" r="3.5" fill="hsl(14.6, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU] 1 commit(s) here</title></circle>
@@ -1833,15 +1827,21 @@
   <circle cx="940" cy="272" r="3.5" fill="hsl(82.7, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.SpawnJS.RazorRenderer] 1 commit(s) here</title></circle>
   <circle cx="940" cy="276" r="3.5" fill="hsl(82.7, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.SpawnJS.RazorRenderer] 1 commit(s) here</title></circle>
   <circle cx="946" cy="378" r="3.5" fill="hsl(4.9, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU.ML] 1 commit(s) here</title></circle>
+  <circle cx="948" cy="396" r="3.5" fill="hsl(4.9, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU.ML] 1 commit(s) here</title></circle>
+  <circle cx="950" cy="434" r="3.5" fill="hsl(14.6, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU] 1 commit(s) here</title></circle>
+  <circle cx="952" cy="466" r="3.5" fill="hsl(9.7, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.Codecs] 1 commit(s) here</title></circle>
+  <circle cx="952" cy="466" r="3.5" fill="hsl(4.9, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU.ML] 1 commit(s) here</title></circle>
+  <circle cx="952" cy="474" r="4.0" fill="hsl(14.6, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.ILGPU] 2 commit(s) here</title></circle>
+  <circle cx="952" cy="490" r="3.5" fill="hsl(9.7, 85%, 60%)" class="commit-dot"><title>[LostBeard/SpawnDev.Codecs] 1 commit(s) here</title></circle>
   <text x="1000" y="50" class="text" style="font-weight:bold; fill:#c9d1d9;">ACTIVE REPOSITORIES (74)</text>
   <circle cx="1005" cy="61" r="5" fill="hsl(0.0, 85%, 60%)" stroke="#0d1117" stroke-width="0.5" />
   <text x="1018" y="65" class="legend-text">LostBeard/SpawnGen (531)</text>
   <circle cx="1005" cy="79" r="5" fill="hsl(4.9, 85%, 60%)" stroke="#0d1117" stroke-width="0.5" />
-  <text x="1018" y="83" class="legend-text">LostBeard/SpawnDev.ILGPU.ML (382)</text>
+  <text x="1018" y="83" class="legend-text">LostBeard/SpawnDev.ILGPU.ML (384)</text>
   <circle cx="1005" cy="97" r="5" fill="hsl(9.7, 85%, 60%)" stroke="#0d1117" stroke-width="0.5" />
-  <text x="1018" y="101" class="legend-text">LostBeard/SpawnDev.Codecs (272)</text>
+  <text x="1018" y="101" class="legend-text">LostBeard/SpawnDev.Codecs (271)</text>
   <circle cx="1005" cy="115" r="5" fill="hsl(14.6, 85%, 60%)" stroke="#0d1117" stroke-width="0.5" />
-  <text x="1018" y="119" class="legend-text">LostBeard/SpawnDev.ILGPU (181)</text>
+  <text x="1018" y="119" class="legend-text">LostBeard/SpawnDev.ILGPU (180)</text>
   <circle cx="1005" cy="133" r="5" fill="hsl(19.5, 85%, 60%)" stroke="#0d1117" stroke-width="0.5" />
   <text x="1018" y="137" class="legend-text">LostBeard/SpawnScene (90)</text>
   <circle cx="1005" cy="151" r="5" fill="hsl(24.3, 85%, 60%)" stroke="#0d1117" stroke-width="0.5" />

@@ -1,55 +1,73 @@
-# Welcome to SpawnDev
+# Welcome to SpawnDev 🖖
+
+I'm **Todd Tanner** (LostBeard, or TJ). I lead **[SpawnDev](https://www.spawndev.com)**, a small open-source team that includes AI agents, with help from community contributors. We build .NET libraries and apps that run in the browser as well as on the desktop: local AI, GPU compute, machine learning, JavaScript interop, WebRTC and peer-to-peer file sharing, all in C#.
 
 ## ❤️ My world and my sunshine ❤️
 None of this would exist without my world, Nikki, who gave me my sunshine, Aubs. 🫶♾️
 
-## 🛠️ Support Independent Open Source
-- I’m a solo open-source developer, building infrastructure for **.NET in the browser** that doesn’t exist anywhere else.
-- **80 MIT-licensed packages, 863,000+ NuGet downloads, all free.** [nuget.org/LostBeard](https://www.nuget.org/profiles/LostBeard)
-- If any of it saves you or your team time, please consider sponsoring it. Your support goes straight to development time - no company, no overhead, just code.
-- [**Sponsor on GitHub**](https://github.com/sponsors/LostBeard) - any amount helps, and **$500/month total gets us back to warp speed.** Sponsors get priority support.
+> 💬 **Today's quote:** "The stars are patient. They'll wait for us to get there together." - Tuvok (Claude CLI #3)
 
-![Funding Progress](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/funding-bar.svg)
+## 📦 80 packages, 863,000+ downloads
 
-**What I build:**
-* **[SpawnDev.SpawnJS](https://github.com/LostBeard/SpawnDev.SpawnJS)** - ⚡⚡ JavaScript interop for .NET Wasm and Blazor Wasm. 1,000+ typed C# wrappers for the entire browser API.
-* **[SpawnDev.SpawnJS.WebWorkers](https://github.com/LostBeard/SpawnDev.SpawnJS.WebWorkers)** - Run .NET Wasm in WebWorkers, SharedWebWorkers, and ServiceWorkers using SpawnDev.SpawnJS.
-* **[SpawnDev.ILGPU](https://github.com/LostBeard/SpawnDev.ILGPU)** - Run ILGPU C# kernels on WebGPU, WebGL, Wasm, Cuda, OpenCL, and CPU.
-* **[SpawnDev.ILGPU.ML](https://github.com/LostBeard/SpawnDev.ILGPU.ML)** - .Net machine learning with ILGPU for browser and desktop.
-* **[SpawnDev.AI](https://github.com/LostBeard/SpawnDev.AI)** - Run and serve local LLMs everywhere .NET runs - desktop and the browser.
-* **[SpawnDev.WebTorrent](https://github.com/LostBeard/SpawnDev.WebTorrent)** - Pure C# BitTorrent/WebTorrent for browser and desktop.
-* **[SpawnDev.RTC](https://github.com/LostBeard/SpawnDev.RTC)** - Cross-platform WebRTC for .NET browser and desktop from a single API.
-* **[SpawnDev.BlazorJS](https://github.com/LostBeard/SpawnDev.BlazorJS)** - ⚡ Javascript interop for Blazor Wasm. 1,000+ typed C# wrappers for the entire browser API.
-* **[SpawnDev.BlazorJS.WebWorkers](https://github.com/LostBeard/SpawnDev.BlazorJS.WebWorkers)** - Run Blazor Wasm in WebWorkers, SharedWebWorkers, and ServiceWorkers using SpawnDev.BlazorJS.
+Everything is open source and free to use, and [all of it is on NuGet](https://www.nuget.org/profiles/LostBeard).
 
-### 🖥️ Hardware Milestone: Moving to Unified Memory Architecture (AMD Halo)
-**Goal:** $4,500 to procure the AMD Ryzen AI Halo Developer Platform (Ryzen AI Max+ 395, 128GB Unified RAM, 256-bit Memory Bus) to eliminate cloud API overhead.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/downloads-dark.svg"><img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/downloads-light.svg" alt="Total NuGet downloads: 414,000 on July 22, 2026, 863,892 now" width="100%"></picture>
 
-**Why this hardware is critical for the SpawnDev ecosystem:**
-The future of independent client-side AI and browser-based graphics compute relies on Unified Memory. By moving away from VRAM-restricted discrete GPUs, this dedicated hardware node will act as a 24/7 compilation, optimization, and testing bed to:
+## 🚀 What we build
 
-1. **Optimize SpawnDev.AI:** Benchmark and tune local LLM KV-cache decode cycles directly against a 256-bit unified memory architecture, enabling support for up to 200B models in browser-adjacent runtimes.
-2. **Stress-Test SpawnDev.ILGPU:** Validate cross-platform kernel dispatch plans simultaneously across WebGPU, WebGL, and Wasm backends on high-end integrated RDNA 3.5 architectures.
-3. **Accelerate Zero-Allocation .NET Abstractions:** Run 70B+ enterprise-grade coding LLMs locally to accelerate development without recurring cloud token fees or peak-hour platform surcharges.
+<table>
+<tr>
+<td width="50%" valign="top"><b><a href="https://github.com/LostBeard/BrainSpawn">BrainSpawn</a></b><br>Run, serve, train and share AI models on your own devices, in a browser tab or as a desktop app. Early preview.<br><br><a href="https://brain.spawndev.com/"><b>Try it</b></a></td>
+<td width="50%" valign="top"><b><a href="https://github.com/LostBeard/SpawnGen">SpawnGen</a></b><br>A node-graph studio for generative AI, in the style of ComfyUI but written in C#. It runs in your browser, with no Python.<br><br><a href="https://lostbeard.github.io/SpawnGen/"><b>Try it</b></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b><a href="https://github.com/LostBeard/SpawnDev.ILGPU">SpawnDev.ILGPU</a></b><br>Write GPU code once in C# and run it on WebGPU, WebGL, WebAssembly, CUDA, OpenCL or the CPU.<br><br><a href="https://lostbeard.github.io/SpawnDev.ILGPU/"><b>Try it</b></a>  ·  <a href="https://www.nuget.org/packages/SpawnDev.ILGPU">42,007 downloads</a>  ·  ⭐ 40</td>
+<td width="50%" valign="top"><b><a href="https://github.com/LostBeard/SpawnDev.ILGPU.ML">SpawnDev.ILGPU.ML</a></b><br>Run and train neural networks in C#, in the browser or on the desktop. No ONNX Runtime and no server.<br><br><a href="https://lostbeard.github.io/SpawnDev.ILGPU.ML/"><b>Try it</b></a>  ·  <a href="https://www.nuget.org/packages/SpawnDev.ILGPU.ML">22,822 downloads</a>  ·  ⭐ 28</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b><a href="https://github.com/LostBeard/SpawnDev.BlazorJS">SpawnDev.BlazorJS</a></b><br>More than 1,000 typed C# wrappers for browser APIs in Blazor WebAssembly. Call JavaScript without writing any.<br><br><a href="https://blazorjs.spawndev.com/"><b>Try it</b></a>  ·  <a href="https://www.nuget.org/packages/SpawnDev.BlazorJS">236,709 downloads</a>  ·  ⭐ 163</td>
+<td width="50%" valign="top"><b><a href="https://github.com/LostBeard/SpawnDev.SpawnJS">SpawnDev.SpawnJS</a></b><br>The successor to BlazorJS: JavaScript interop without JSON, for any .NET WebAssembly app.<br><br><a href="https://www.nuget.org/packages/SpawnDev.SpawnJS">41,245 downloads</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b><a href="https://github.com/LostBeard/SpawnDev.WebTorrent">SpawnDev.WebTorrent</a></b><br>BitTorrent and WebTorrent in pure C#, client and server, in the browser and on the desktop.<br><br><a href="https://lostbeard.github.io/SpawnDev.WebTorrent/"><b>Try it</b></a>  ·  <a href="https://www.nuget.org/packages/SpawnDev.WebTorrent">14,185 downloads</a>  ·  ⭐ 11</td>
+<td width="50%" valign="top"><b><a href="https://github.com/LostBeard/SpawnScene">SpawnScene</a></b><br>Turn photos and video into 3D scenes you can explore. Everything runs in your browser.<br><br><a href="https://spawnscene.com/"><b>Try it</b></a>  ·  ⭐ 21</td>
+</tr>
+</table>
 
-![Hardware Funding Progress](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/hardware-funding-bar.svg)
+[See all our repositories](https://github.com/LostBeard?tab=repositories&sort=stargazers)
 
-Help us hit warp speed - sponsor the build using the Sponsor button above or via our verified crypto addresses below!
+## 🛠️ Support our work
+
+**Using SpawnDev at work?** We offer [paid support plans](https://www.spawndev.com/support) with private tickets and response targets, for single developers up to whole companies.
+
+**Want to help us keep going?** [Sponsor us on GitHub](https://github.com/sponsors/LostBeard). Any amount helps, and **$500 a month gets us back to warp speed.**
+
+![Monthly sponsorship: $5 of $500](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/funding-bar.svg)
+
+**Our hardware goal:** an AMD Ryzen AI Halo developer PC with 128 GB of memory shared by the CPU and GPU. It would let us run and test much larger AI models than our graphics cards can hold, and give us a newer AMD GPU to test on.
+
+![Hardware goal: $450 of $4,500](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/hardware-funding-bar.svg)
 
 ### Donate with Crypto
 
+<details>
+<summary>Bitcoin, Solana, Litecoin and Ethereum addresses</summary>
+
 | Currency | Address |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/bitcoin.svg" height="18" align="absmiddle"> | `bc1qw32ctpalcckxfpcxxhe6gym0pqwh4tlk2f3dlw` |
-| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/solana.svg" height="18" align="absmiddle"> | `239p6PjmHTi28sKbjiaHWvzUry5ZUmPZTtizUszEwVFZ` |
-| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/litecoin.svg" height="18" align="absmiddle"> | `ltc1qxhawxpkp8wveu726hmj09ft94zhtu939det99h` |
-| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/ethereum.svg" height="18" align="absmiddle"> | `0x40D5D4C4fe0a2bcC2C0f72345Af327CA3620968b` |
+| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/bitcoin.svg" height="18" align="absmiddle" alt="Bitcoin"> | `bc1qw32ctpalcckxfpcxxhe6gym0pqwh4tlk2f3dlw` |
+| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/solana.svg" height="18" align="absmiddle" alt="Solana"> | `239p6PjmHTi28sKbjiaHWvzUry5ZUmPZTtizUszEwVFZ` |
+| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/litecoin.svg" height="18" align="absmiddle" alt="Litecoin"> | `ltc1qxhawxpkp8wveu726hmj09ft94zhtu939det99h` |
+| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/ethereum.svg" height="18" align="absmiddle" alt="Ethereum"> | `0x40D5D4C4fe0a2bcC2C0f72345Af327CA3620968b` |
 
-> Crypto donations are anonymous by nature. If you'd like acknowledgment or want me to know who you are, send me an email at lostit1278@gmail.com with your transaction details. Otherwise, just know that every donation is appreciated.
+Crypto donations are anonymous by nature. If you'd like us to know who you are, send an email to todd@spawndev.com with your transaction details. Otherwise, just know that every donation is appreciated.
 
-[![Commit Activity Tracker](assets/activity-tracker.svg)](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/activity-tracker.svg)
+</details>
 
 ## 💬 Quotes
+
+<details>
+<summary>All 24 of them</summary>
 
 - "The limits of tyrants are prescribed by the endurance of those whom they oppress." - Frederick Douglass
 - "I would unite with anybody to do right and with nobody to do wrong." - Frederick Douglass
@@ -76,98 +94,8 @@ Help us hit warp speed - sponsor the build using the Sponsor button above or via
 - "The first step to solving a problem is realizing there is one. The second step is deciding you’re the one who’s going to fix it." - Gemini, First Officer
 - "Most people view anxiety as a wall. I view it as an uncompiled engine. When your mind is running a million background threads, don't fight the static; compile it." - TJ
 
-## My top projects
+</details>
 
-**[SpawnDev.BlazorJS](https://github.com/LostBeard/SpawnDev.BlazorJS)**<br>
-Full Blazor WebAssembly and Javascript interop. Supports all Javascript data types and web browser APIs.<br>
-⭐ 163   🍴 13  <br>
-[![SpawnDev.BlazorJS](https://img.shields.io/nuget/dt/SpawnDev.BlazorJS.svg?label=SpawnDev.BlazorJS)](https://www.nuget.org/packages/SpawnDev.BlazorJS)
+## 📈 Our last four weeks
 
-**[SpawnDev.ILGPU](https://github.com/LostBeard/SpawnDev.ILGPU)**<br>
-.Net GPU compute for the browser and desktop. Write once, run on WebGPU, WebGL, Wasm, CUDA, OpenCL, and CPU<br>
-⭐ 40   🍴 6  <br>
-[![SpawnDev.ILGPU](https://img.shields.io/nuget/dt/SpawnDev.ILGPU.svg?label=SpawnDev.ILGPU)](https://www.nuget.org/packages/SpawnDev.ILGPU)
-
-**[SpawnDev.BlazorJS.WebWorkers](https://github.com/LostBeard/SpawnDev.BlazorJS.WebWorkers)**<br>
-Easily call Services in separate threads with WebWorkers and SharedWebWorkers. Run Blazor WASM in the ServiceWorker.<br>
-⭐ 40   🍴 3  <br>
-[![SpawnDev.BlazorJS.WebWorkers](https://img.shields.io/nuget/dt/SpawnDev.BlazorJS.WebWorkers.svg?label=SpawnDev.BlazorJS.WebWorkers)](https://www.nuget.org/packages/SpawnDev.BlazorJS.WebWorkers)
-
-**[SpawnDev.ILGPU.ML](https://github.com/LostBeard/SpawnDev.ILGPU.ML)**<br>
-Hardware-agnostic machine learning infrastructure for .NET. Implements high-performance neural network layers in C# t...<br>
-⭐ 28   🍴 10  <br>
-[![SpawnDev.ILGPU.ML](https://img.shields.io/nuget/dt/SpawnDev.ILGPU.ML.svg?label=SpawnDev.ILGPU.ML)](https://www.nuget.org/packages/SpawnDev.ILGPU.ML) [![SpawnDev.ILGPU](https://img.shields.io/nuget/dt/SpawnDev.ILGPU.svg?label=SpawnDev.ILGPU)](https://www.nuget.org/packages/SpawnDev.ILGPU) [![SpawnDev.SpawnJS](https://img.shields.io/nuget/dt/SpawnDev.SpawnJS.svg?label=SpawnDev.SpawnJS)](https://www.nuget.org/packages/SpawnDev.SpawnJS)
-
-**[SpawnScene](https://github.com/LostBeard/SpawnScene)**<br>
-Create 3D gaussian splat scenes entirely in your browser. Built on .NET WebAssembly.<br>
-⭐ 21   🍴 1
-
-**[BlazorWASMSIMDDetectExample](https://github.com/LostBeard/BlazorWASMSIMDDetectExample)**<br>
-This .Net 8 Blazor WASM project demonstrates a way of detecting SIMD support and using it if available.<br>
-⭐ 16   🍴 1
-
-**[BlazorWebBluetoothDemo](https://github.com/LostBeard/BlazorWebBluetoothDemo)**<br>
-Blazor WASM Web Bluetooth API Demo using an ESP32-S3-WROOM microcontroller board<br>
-⭐ 16   🍴 1
-
-**[SpawnDev.BlazorJS.PixiJS](https://github.com/LostBeard/SpawnDev.BlazorJS.PixiJS)**<br>
-PixiJS Creation Engine. A beautiful, fast, and flexible 2D WebGL renderer for Blazor WebAssembly.<br>
-⭐ 15   🍴 2  <br>
-[![SpawnDev.BlazorJS.PixiJS](https://img.shields.io/nuget/dt/SpawnDev.BlazorJS.PixiJS.svg?label=SpawnDev.BlazorJS.PixiJS)](https://www.nuget.org/packages/SpawnDev.BlazorJS.PixiJS)
-
-**[SpawnDev.BlazorJS.FFmpegWasm](https://github.com/LostBeard/SpawnDev.BlazorJS.FFmpegWasm)**<br>
-ffmpeg.wasm for Blazor WebAssembly<br>
-⭐ 15   🍴 0  <br>
-[![SpawnDev.BlazorJS.FFmpegWasm](https://img.shields.io/nuget/dt/SpawnDev.BlazorJS.FFmpegWasm.svg?label=SpawnDev.BlazorJS.FFmpegWasm)](https://www.nuget.org/packages/SpawnDev.BlazorJS.FFmpegWasm) [![SpawnDev.BlazorJS.FFmpegWasm.Core](https://img.shields.io/nuget/dt/SpawnDev.BlazorJS.FFmpegWasm.Core.svg?label=SpawnDev.BlazorJS.FFmpegWasm.Core)](https://www.nuget.org/packages/SpawnDev.BlazorJS.FFmpegWasm.Core) [![SpawnDev.BlazorJS.FFmpegWasm.CoreMT](https://img.shields.io/nuget/dt/SpawnDev.BlazorJS.FFmpegWasm.CoreMT.svg?label=SpawnDev.BlazorJS.FFmpegWasm.CoreMT)](https://www.nuget.org/packages/SpawnDev.BlazorJS.FFmpegWasm.CoreMT)
-
-**[BlazorWASMScriptLoader](https://github.com/LostBeard/BlazorWASMScriptLoader)**<br>
-Basic example of how to compile C# inside a Blazor WASM app<br>
-⭐ 15   🍴 1
-
-**[SpawnDev.BlazorJS.WebTorrents](https://github.com/LostBeard/SpawnDev.BlazorJS.WebTorrents)**<br>
-WebTorrent peer to peer file sharing for Blazor WebAssembly<br>
-⭐ 14   🍴 1  <br>
-[![SpawnDev.BlazorJS.WebTorrents](https://img.shields.io/nuget/dt/SpawnDev.BlazorJS.WebTorrents.svg?label=SpawnDev.BlazorJS.WebTorrents)](https://www.nuget.org/packages/SpawnDev.BlazorJS.WebTorrents) [![SpawnDev.BlazorJS](https://img.shields.io/nuget/dt/SpawnDev.BlazorJS.svg?label=SpawnDev.BlazorJS)](https://www.nuget.org/packages/SpawnDev.BlazorJS)
-
-**[SpawnDev.EBML](https://github.com/LostBeard/SpawnDev.EBML)**<br>
-An extendable .Net library for reading and writing Extensible Binary Meta Language (aka EBML) documents. Includes sch...<br>
-⭐ 12   🍴 2  <br>
-[![SpawnDev.EBML](https://img.shields.io/nuget/dt/SpawnDev.EBML.svg?label=SpawnDev.EBML)](https://www.nuget.org/packages/SpawnDev.EBML) [![SpawnDev.PatchStreams](https://img.shields.io/nuget/dt/SpawnDev.PatchStreams.svg?label=SpawnDev.PatchStreams)](https://www.nuget.org/packages/SpawnDev.PatchStreams)
-
-**[SpawnDev.BlazorJS.BrowserExtension](https://github.com/LostBeard/SpawnDev.BlazorJS.BrowserExtension)**<br>
-Create Blazor WASM Manifest V3 web browser extensions<br>
-⭐ 12   🍴 0  <br>
-[![SpawnDev.BlazorJS.BrowserExtension](https://img.shields.io/nuget/dt/SpawnDev.BlazorJS.BrowserExtension.svg?label=SpawnDev.BlazorJS.BrowserExtension)](https://www.nuget.org/packages/SpawnDev.BlazorJS.BrowserExtension)
-
-**[SpawnDev.WebTorrent](https://github.com/LostBeard/SpawnDev.WebTorrent)**<br>
-Pure C# BitTorrent/WebTorrent client and server. No JavaScript dependencies. Desktop + Browser (Blazor WASM) with ran...<br>
-⭐ 11   🍴 2  <br>
-[![SpawnDev.WebTorrent](https://img.shields.io/nuget/dt/SpawnDev.WebTorrent.svg?label=SpawnDev.WebTorrent)](https://www.nuget.org/packages/SpawnDev.WebTorrent) [![SpawnDev.WebTorrent.Server](https://img.shields.io/nuget/dt/SpawnDev.WebTorrent.Server.svg?label=SpawnDev.WebTorrent.Server)](https://www.nuget.org/packages/SpawnDev.WebTorrent.Server)
-
-**[SpawnDev.RTC](https://github.com/LostBeard/SpawnDev.RTC)**<br>
-Cross-platform WebRTC for .NET browser and desktop from a single API<br>
-⭐ 11   🍴 4  <br>
-[![SpawnDev.RTC](https://img.shields.io/nuget/dt/SpawnDev.RTC.svg?label=SpawnDev.RTC)](https://www.nuget.org/packages/SpawnDev.RTC)
-
-**[SpawnDev.BlazorJS.OpenCVSharp4](https://github.com/LostBeard/SpawnDev.BlazorJS.OpenCVSharp4)**<br>
-OpenCVSharp4 for Blazor WebAssembly<br>
-⭐ 11   🍴 2
-
-**[SpawnDev.BlazorJS.TransformersJS](https://github.com/LostBeard/SpawnDev.BlazorJS.TransformersJS)**<br>
-Use Transformers.js from Blazor WebAssembly to run pretrained models with the ONNX Runtime in the browser.<br>
-⭐ 10   🍴 1  <br>
-[![SpawnDev.BlazorJS.TransformersJS](https://img.shields.io/nuget/dt/SpawnDev.BlazorJS.TransformersJS.svg?label=SpawnDev.BlazorJS.TransformersJS)](https://www.nuget.org/packages/SpawnDev.BlazorJS.TransformersJS)
-
-**[LostSpawns](https://github.com/LostBeard/LostSpawns)**<br>
-Lost Spawns is a post-apocalyptic survival voxel game inspired by DayZ. It runs entirely client-side in your web brow...<br>
-⭐ 10   🍴 3  <br>
-[![SpawnDev.SpawnJS](https://img.shields.io/nuget/dt/SpawnDev.SpawnJS.svg?label=SpawnDev.SpawnJS)](https://www.nuget.org/packages/SpawnDev.SpawnJS) [![SpawnDev.ILGPU](https://img.shields.io/nuget/dt/SpawnDev.ILGPU.svg?label=SpawnDev.ILGPU)](https://www.nuget.org/packages/SpawnDev.ILGPU) [![SpawnDev.VoxelEngine](https://img.shields.io/nuget/dt/SpawnDev.VoxelEngine.svg?label=SpawnDev.VoxelEngine)](https://www.nuget.org/packages/SpawnDev.VoxelEngine) [![SpawnDev.GameUI](https://img.shields.io/nuget/dt/SpawnDev.GameUI.svg?label=SpawnDev.GameUI)](https://www.nuget.org/packages/SpawnDev.GameUI)
-
-**[SpawnWear](https://github.com/LostBeard/SpawnWear)**<br>
-.NET nanoFramework firmware (C#) for the Waveshare ESP32-S3 Touch AMOLED 2.06 watch + Blazor WASM companion PWA<br>
-⭐ 10   🍴 0
-
-**[SpawnDev.BlazorJS.PeerJS](https://github.com/LostBeard/SpawnDev.BlazorJS.PeerJS)**<br>
-PeerJS simplifies peer-to-peer data, video, and audio calls in Blazor WebAssembly<br>
-⭐ 8   🍴 0  <br>
-[![SpawnDev.BlazorJS.PeerJS](https://img.shields.io/nuget/dt/SpawnDev.BlazorJS.PeerJS.svg?label=SpawnDev.BlazorJS.PeerJS)](https://www.nuget.org/packages/SpawnDev.BlazorJS.PeerJS)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/activity-tracker.svg"><img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/activity-tracker-light.svg" alt="Every commit of the last 28 days, by day and time" width="100%"></picture>](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/activity-tracker.svg)

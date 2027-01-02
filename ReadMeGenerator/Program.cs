@@ -38,6 +38,7 @@ services.AddHttpClient<NuGetStatsService>();
 services.AddTransient<GitHubRepoService>();
 services.AddTransient<FundingService>();
 services.AddTransient<ActivityTrackerService>();
+services.AddTransient<DownloadHistoryService>();
 
 await using var sp = services.BuildServiceProvider();
 var logger = sp.GetRequiredService<ILoggerFactory>().CreateLogger("ReadMeGenerator");
@@ -47,17 +48,27 @@ logger.LogInformation("Fetching NuGet profile stats...");
 var nuget = sp.GetRequiredService<NuGetStatsService>();
 data.NuGet = await nuget.GetProfileStatsAsync();
 
-logger.LogInformation("Fetching top repositories...");
+logger.LogInformation("Updating download history...");
+var history = await sp.GetRequiredService<DownloadHistoryService>().UpdateAsync(repoRoot, data.NuGet.TotalDownloads);
+data.FirstRecord = history[0];
+
+logger.LogInformation("Reading projects.json...");
 var repos = sp.GetRequiredService<GitHubRepoService>();
-data.TopRepos = await repos.GetTopReposAsync();
+data.Projects = await repos.GetProjectsAsync(repoRoot, data.NuGet);
+
+logger.LogInformation("Reading quotes.txt...");
+data.Quotes = await QuoteService.LoadAsync(repoRoot);
+data.QuoteOfTheDay = QuoteService.ForDay(data.Quotes, DateOnly.FromDateTime(DateTime.UtcNow));
 
 logger.LogInformation("Updating monthly funding bar...");
 var funding = sp.GetRequiredService<FundingService>();
 var fundingStats = await funding.GetMonthlyFundingStatsAsync();
+data.Monthly = fundingStats;
 await funding.WriteMonthlyFundingBarAsync(repoRoot, fundingStats);
 
 logger.LogInformation("Updating hardware funding bar...");
 var hardwareStats = await funding.GetHardwareFundingStatsAsync(repoRoot);
+data.Hardware = hardwareStats;
 await funding.WriteHardwareFundingBarAsync(repoRoot, hardwareStats);
 
 logger.LogInformation("Updating activity tracker...");

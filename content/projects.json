@@ -1,0 +1,46 @@
+[
+  {
+    "repo": "BrainSpawn",
+    "text": "Run, serve, train and share AI models on your own devices, in a browser tab or as a desktop app. Early preview.",
+    "tryUrl": "https://brain.spawndev.com/"
+  },
+  {
+    "repo": "SpawnGen",
+    "text": "A node-graph studio for generative AI, in the style of ComfyUI but written in C#. It runs in your browser, with no Python.",
+    "tryUrl": "https://lostbeard.github.io/SpawnGen/"
+  },
+  {
+    "repo": "SpawnDev.ILGPU",
+    "text": "Write GPU code once in C# and run it on WebGPU, WebGL, WebAssembly, CUDA, OpenCL or the CPU.",
+    "tryUrl": "https://lostbeard.github.io/SpawnDev.ILGPU/",
+    "package": "SpawnDev.ILGPU"
+  },
+  {
+    "repo": "SpawnDev.ILGPU.ML",
+    "text": "Run and train neural networks in C#, in the browser or on the desktop. No ONNX Runtime and no server.",
+    "tryUrl": "https://lostbeard.github.io/SpawnDev.ILGPU.ML/",
+    "package": "SpawnDev.ILGPU.ML"
+  },
+  {
+    "repo": "SpawnDev.BlazorJS",
+    "text": "More than 1,000 typed C# wrappers for browser APIs in Blazor WebAssembly. Call JavaScript without writing any.",
+    "tryUrl": "https://blazorjs.spawndev.com/",
+    "package": "SpawnDev.BlazorJS"
+  },
+  {
+    "repo": "SpawnDev.SpawnJS",
+    "text": "The successor to BlazorJS: JavaScript interop without JSON, for any .NET WebAssembly app.",
+    "package": "SpawnDev.SpawnJS"
+  },
+  {
+    "repo": "SpawnDev.WebTorrent",
+    "text": "BitTorrent and WebTorrent in pure C#, client and server, in the browser and on the desktop.",
+    "tryUrl": "https://lostbeard.github.io/SpawnDev.WebTorrent/",
+    "package": "SpawnDev.WebTorrent"
+  },
+  {
+    "repo": "SpawnScene",
+    "text": "Turn photos and video into 3D scenes you can explore. Everything runs in your browser.",
+    "tryUrl": "https://spawnscene.com/"
+  }
+]

@@ -79,7 +79,8 @@ public sealed class ActivityTrackerService
         Directory.CreateDirectory(assetsDir);
         var outPath = Path.Combine(assetsDir, "activity-tracker.svg");
         await File.WriteAllTextAsync(outPath, svg, ct);
-        _logger.LogInformation("Wrote {Path}", outPath);
+        await File.WriteAllTextAsync(Path.Combine(assetsDir, "activity-tracker-light.svg"), ToLight(svg), ct);
+        _logger.LogInformation("Wrote {Path} and its light version", outPath);
     }
 
     private async Task<List<string>> GetRepositoriesAsync(CancellationToken ct)
@@ -88,9 +89,9 @@ public sealed class ActivityTrackerService
         var page = 1;
         while (true)
         {
-            // Authenticated /user/repos includes private repos the token can see
+            // The chart is public, so private repos the token can see are left out
             var json = await _api.GetStringAsync(
-                $"user/repos?per_page=100&page={page}&affiliation=owner", ct);
+                $"user/repos?per_page=100&page={page}&affiliation=owner&visibility=public", ct);
             using var doc = JsonDocument.Parse(json);
             var count = 0;
             foreach (var element in doc.RootElement.EnumerateArray())
@@ -321,6 +322,15 @@ public sealed class ActivityTrackerService
         svg.AppendLine("</svg>");
         return svg.ToString();
     }
+
+    /// <summary>The chart is drawn for GitHub's dark theme; this swaps in the light theme's colors.</summary>
+    private static string ToLight(string svg) => svg
+        .Replace("#0d1117", "#ffffff")
+        .Replace("#30363d", "#d0d7de")
+        .Replace("#21262d", "#e4e8ec")
+        .Replace("#8b949e", "#59636e")
+        .Replace("#c9d1d9", "#1f2328")
+        .Replace("85%, 60%)", "85%, 42%)");
 
     private static string GetStableColor(int index, int totalCount)
     {

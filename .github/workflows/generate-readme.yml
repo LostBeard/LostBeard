@@ -5,6 +5,13 @@ on:
     # Runs at 04:23 UTC to avoid high-traffic queues
     - cron: '23 4 * * *'
   workflow_dispatch:
+  # Editing the quotes or the projects updates the page right away
+  push:
+    branches: [main]
+    paths:
+      - 'content/quotes.txt'
+      - 'content/projects.json'
+      - 'ReadMeGenerator/**'
 
 jobs:
   generate:
@@ -29,5 +36,5 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add README.md assets/funding-bar.svg assets/hardware-funding-bar.svg assets/activity-tracker.svg
+          git add README.md content/nuget-history.csv assets
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: regenerate profile README [skip ci]" && git push)

@@ -4,6 +4,7 @@ public sealed class NuGetProfileStats
 {
     public int PackageCount { get; init; }
     public long TotalDownloads { get; init; }
+    public IReadOnlyDictionary<string, long> DownloadsByPackage { get; init; } = new Dictionary<string, long>();
 
     /// <summary>Rounded-down thousands with + suffix, e.g. 523456 -> "523,000+".</summary>
     public string FormattedDownloads

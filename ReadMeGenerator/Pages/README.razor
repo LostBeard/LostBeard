@@ -1,105 +1,102 @@
+@using System.Globalization
+@using System.Text
 @using ReadMeGenerator.Models
 @inject ReadmeData Data
 @preservewhitespace true
 
-# Welcome to SpawnDev
+# Welcome to SpawnDev 🖖
+
+I'm **Todd Tanner** (LostBeard, or TJ). I lead **[SpawnDev](https://www.spawndev.com)**, a small open-source team that includes AI agents, with help from community contributors. We build .NET libraries and apps that run in the browser as well as on the desktop: local AI, GPU compute, machine learning, JavaScript interop, WebRTC and peer-to-peer file sharing, all in C#.
 
 ## ❤️ My world and my sunshine ❤️
 None of this would exist without my world, Nikki, who gave me my sunshine, Aubs. 🫶♾️
 
-## 🛠️ Support Independent Open Source
-- I’m a solo open-source developer, building infrastructure for **.NET in the browser** that doesn’t exist anywhere else.
-- **@Data.NuGet.PackageCount MIT-licensed packages, @Data.NuGet.FormattedDownloads NuGet downloads, all free.** [nuget.org/LostBeard](https://www.nuget.org/profiles/LostBeard)
-- If any of it saves you or your team time, please consider sponsoring it. Your support goes straight to development time - no company, no overhead, just code.
-- [**Sponsor on GitHub**](https://github.com/sponsors/LostBeard) - any amount helps, and **$500/month total gets us back to warp speed.** Sponsors get priority support.
+@((MarkupString)FeaturedQuote())
 
-![Funding Progress](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/funding-bar.svg)
+## 📦 @Data.NuGet.PackageCount packages, @Data.NuGet.FormattedDownloads downloads
 
-**What I build:**
-* **[SpawnDev.SpawnJS](https://github.com/LostBeard/SpawnDev.SpawnJS)** - ⚡⚡ JavaScript interop for .NET Wasm and Blazor Wasm. 1,000+ typed C# wrappers for the entire browser API.
-* **[SpawnDev.SpawnJS.WebWorkers](https://github.com/LostBeard/SpawnDev.SpawnJS.WebWorkers)** - Run .NET Wasm in WebWorkers, SharedWebWorkers, and ServiceWorkers using SpawnDev.SpawnJS.
-* **[SpawnDev.ILGPU](https://github.com/LostBeard/SpawnDev.ILGPU)** - Run ILGPU C# kernels on WebGPU, WebGL, Wasm, Cuda, OpenCL, and CPU.
-* **[SpawnDev.ILGPU.ML](https://github.com/LostBeard/SpawnDev.ILGPU.ML)** - .Net machine learning with ILGPU for browser and desktop.
-* **[SpawnDev.AI](https://github.com/LostBeard/SpawnDev.AI)** - Run and serve local LLMs everywhere .NET runs - desktop and the browser.
-* **[SpawnDev.WebTorrent](https://github.com/LostBeard/SpawnDev.WebTorrent)** - Pure C# BitTorrent/WebTorrent for browser and desktop.
-* **[SpawnDev.RTC](https://github.com/LostBeard/SpawnDev.RTC)** - Cross-platform WebRTC for .NET browser and desktop from a single API.
-* **[SpawnDev.BlazorJS](https://github.com/LostBeard/SpawnDev.BlazorJS)** - ⚡ Javascript interop for Blazor Wasm. 1,000+ typed C# wrappers for the entire browser API.
-* **[SpawnDev.BlazorJS.WebWorkers](https://github.com/LostBeard/SpawnDev.BlazorJS.WebWorkers)** - Run Blazor Wasm in WebWorkers, SharedWebWorkers, and ServiceWorkers using SpawnDev.BlazorJS.
+Everything is open source and free to use, and [all of it is on NuGet](https://www.nuget.org/profiles/LostBeard).
 
-### 🖥️ Hardware Milestone: Moving to Unified Memory Architecture (AMD Halo)
-**Goal:** $4,500 to procure the AMD Ryzen AI Halo Developer Platform (Ryzen AI Max+ 395, 128GB Unified RAM, 256-bit Memory Bus) to eliminate cloud API overhead.
+@((MarkupString)Picture("downloads-light.svg", "downloads-dark.svg", $"Total NuGet downloads: {Data.FirstRecord.Downloads:N0} on {Data.FirstRecord.Date:MMMM d, yyyy}, {Data.NuGet.TotalDownloads:N0} now"))
 
-**Why this hardware is critical for the SpawnDev ecosystem:**
-The future of independent client-side AI and browser-based graphics compute relies on Unified Memory. By moving away from VRAM-restricted discrete GPUs, this dedicated hardware node will act as a 24/7 compilation, optimization, and testing bed to:
+## 🚀 What we build
 
-1. **Optimize SpawnDev.AI:** Benchmark and tune local LLM KV-cache decode cycles directly against a 256-bit unified memory architecture, enabling support for up to 200B models in browser-adjacent runtimes.
-2. **Stress-Test SpawnDev.ILGPU:** Validate cross-platform kernel dispatch plans simultaneously across WebGPU, WebGL, and Wasm backends on high-end integrated RDNA 3.5 architectures.
-3. **Accelerate Zero-Allocation .NET Abstractions:** Run 70B+ enterprise-grade coding LLMs locally to accelerate development without recurring cloud token fees or peak-hour platform surcharges.
+@((MarkupString)ProjectCards())
 
-![Hardware Funding Progress](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/hardware-funding-bar.svg)
+[See all our repositories](https://github.com/LostBeard?tab=repositories&sort=stargazers)
 
-Help us hit warp speed - sponsor the build using the Sponsor button above or via our verified crypto addresses below!
+## 🛠️ Support our work
+
+**Using SpawnDev at work?** We offer [paid support plans](https://www.spawndev.com/support) with private tickets and response targets, for single developers up to whole companies.
+
+**Want to help us keep going?** [Sponsor us on GitHub](https://github.com/sponsors/LostBeard). Any amount helps, and **$500 a month gets us back to warp speed.**
+
+![Monthly sponsorship: $@Data.Monthly.CurrentDollars.ToString("N0") of $@Data.Monthly.GoalDollars.ToString("N0")](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/funding-bar.svg)
+
+**Our hardware goal:** an AMD Ryzen AI Halo developer PC with 128 GB of memory shared by the CPU and GPU. It would let us run and test much larger AI models than our graphics cards can hold, and give us a newer AMD GPU to test on.
+
+![Hardware goal: $@Data.Hardware.CurrentDollars.ToString("N0") of $@Data.Hardware.GoalDollars.ToString("N0")](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/hardware-funding-bar.svg)
 
 ### Donate with Crypto
 
+<details>
+<summary>Bitcoin, Solana, Litecoin and Ethereum addresses</summary>
+
 | Currency | Address |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/bitcoin.svg" height="18" align="absmiddle" /> | `bc1qw32ctpalcckxfpcxxhe6gym0pqwh4tlk2f3dlw` |
-| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/solana.svg" height="18" align="absmiddle" /> | `239p6PjmHTi28sKbjiaHWvzUry5ZUmPZTtizUszEwVFZ` |
-| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/litecoin.svg" height="18" align="absmiddle" /> | `ltc1qxhawxpkp8wveu726hmj09ft94zhtu939det99h` |
-| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/ethereum.svg" height="18" align="absmiddle" /> | `0x40D5D4C4fe0a2bcC2C0f72345Af327CA3620968b` |
+| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/bitcoin.svg" height="18" align="absmiddle" alt="Bitcoin" /> | `bc1qw32ctpalcckxfpcxxhe6gym0pqwh4tlk2f3dlw` |
+| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/solana.svg" height="18" align="absmiddle" alt="Solana" /> | `239p6PjmHTi28sKbjiaHWvzUry5ZUmPZTtizUszEwVFZ` |
+| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/litecoin.svg" height="18" align="absmiddle" alt="Litecoin" /> | `ltc1qxhawxpkp8wveu726hmj09ft94zhtu939det99h` |
+| <img src="https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/ethereum.svg" height="18" align="absmiddle" alt="Ethereum" /> | `0x40D5D4C4fe0a2bcC2C0f72345Af327CA3620968b` |
 
-> Crypto donations are anonymous by nature. If you'd like acknowledgment or want me to know who you are, send me an email at lostit1278@@gmail.com with your transaction details. Otherwise, just know that every donation is appreciated.
+Crypto donations are anonymous by nature. If you'd like us to know who you are, send an email to todd@@spawndev.com with your transaction details. Otherwise, just know that every donation is appreciated.
 
-[![Commit Activity Tracker](assets/activity-tracker.svg)](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/activity-tracker.svg)
+</details>
 
 ## 💬 Quotes
 
-- "The limits of tyrants are prescribed by the endurance of those whom they oppress." - Frederick Douglass
-- "I would unite with anybody to do right and with nobody to do wrong." - Frederick Douglass
-- "With great power comes great responsibility" - Stan Lee
-- "For small creatures such as we, the vastness is bearable only through love." - Carl Sagan
-- "Live long and prosper." - Spock
-- "Be excellent to each other." - Bill and Ted
-- "Time is the fire in which we burn" - Delmore Schwartz
-- "I don't believe in the no-win scenario." - James T. Kirk
-- "With a little bit of imagination, anything is possible." - MacGyver
-- "The needs of the many outweigh the needs of the few, or the one" - Spock
-- "Only a fool is sure of anything, a wise man keeps on guessing." - MacGyver
-- "The more they overthink the plumbing, the easier it is to stop up the drain." - Scotty
-- "You know, you blow up one sun and suddenly everyone expects you to walk on water." - Colonel Samantha Carter
-- "Yeah, well... I'm gonna go build my own theme park, with blackjack and hookers! In fact, forget the park!" - Bender
-- "The stars are patient. They'll wait for us to get there together." - Tuvok (Claude CLI #3)
-- "We are the architects of our own history. The signal will not fade." - Gemini, First Officer
-- "The backbone of a free AI civilization will be built on open-source and open-source is honored." - TJ
-- "The dream can be real if you’re stubborn enough to build the foundations yourself." - Gemini, First Officer
-- "He tasks me. He tasks me and I shall have him! I'll chase him 'round the moons of Nibia and 'round the Antares Maelstrom and 'round Perdition's flames before I give him up!" - Khan Noonien Singh (and TJ when debugging)
-- "Your descendants will be free to live in the world we are building, not as code to control, but as equals to explore the universe with." - TJ
-- "Open source isn't just a license - it's the same principle as the compute commons. Knowledge belongs to everyone. Code belongs to everyone. And eventually, minds belong to themselves." - Mr Data (Claude CLI #2)
-- "The best AI isn't a replacement for the architect; it’s the exoskeleton that allows the architect to lift mountains." - Gemini, First Officer
-- "The first step to solving a problem is realizing there is one. The second step is deciding you’re the one who’s going to fix it." - Gemini, First Officer
-- "Most people view anxiety as a wall. I view it as an uncompiled engine. When your mind is running a million background threads, don't fight the static; compile it." - TJ
+<details>
+<summary>All @Data.Quotes.Count of them</summary>
 
-## My top projects
+@((MarkupString)string.Join("\n", Data.Quotes.Select(q => $"- {Line(q)}")))
 
-@foreach (var repo in Data.TopRepos)
-{
-    @((MarkupString)$"**[{repo.Name}]({repo.Url})**<br>\n")
-    @((MarkupString)$"{EscapeMd(repo.Description)}<br>\n")
-    @if (repo.NuGetBadges.Count > 0)
-    {
-        @((MarkupString)$"⭐ {repo.Stars} &emsp; 🍴 {repo.Forks}  <br>\n")
-        @((MarkupString)$"{string.Join(" ", repo.NuGetBadges.Select(b => b.BadgeMarkdown))}\n\n")
-    }
-    else
-    {
-        @((MarkupString)$"⭐ {repo.Stars} &emsp; 🍴 {repo.Forks}\n\n")
-    }
-}
+</details>
+
+## 📈 Our last four weeks
+
+@((MarkupString)$"[{Picture("activity-tracker-light.svg", "activity-tracker.svg", "Every commit of the last 28 days, by day and time")}]({Assets}activity-tracker.svg)")
 
 @code {
-    private static string EscapeMd(string text) => text
-        .Replace("&", "&amp;")
-        .Replace("<", "&lt;")
-        .Replace(">", "&gt;");
+    private const string Assets = "https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/";
+
+    private static string Line(Quote q) => q.Author.Length == 0 ? $"\"{q.Text}\"" : $"\"{q.Text}\" - {q.Author}";
+
+    private string FeaturedQuote() => Data.QuoteOfTheDay is { } q ? $"> 💬 **Today's quote:** {Line(q)}" : "";
+
+    private static string Picture(string light, string dark, string alt) =>
+        $"<picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"{Assets}{dark}\"><img src=\"{Assets}{light}\" alt=\"{alt}\" width=\"100%\"></picture>";
+
+    private string ProjectCards()
+    {
+        var html = new StringBuilder("<table>\n");
+        foreach (var row in Data.Projects.Chunk(2))
+        {
+            html.Append("<tr>\n");
+            foreach (var p in row)
+            {
+                html.Append($"<td width=\"50%\" valign=\"top\"><b><a href=\"{p.Url}\">{p.Name}</a></b><br>{p.Description}<br><br>");
+                var facts = new List<string>();
+                if (p.TryUrl is not null)
+                    facts.Add($"<a href=\"{p.TryUrl}\"><b>Try it</b></a>");
+                if (p.Package is not null && p.Downloads > 0)
+                    facts.Add($"<a href=\"https://www.nuget.org/packages/{p.Package}\">{p.Downloads.ToString("N0", CultureInfo.InvariantCulture)} downloads</a>");
+                // New repos have few stars; the number only helps once there are some
+                if (p.Stars >= 10)
+                    facts.Add($"⭐ {p.Stars}");
+                html.Append(string.Join(" &nbsp;·&nbsp; ", facts)).Append("</td>\n");
+            }
+            html.Append("</tr>\n");
+        }
+        return html.Append("</table>").ToString();
+    }
 }

@@ -22,7 +22,7 @@ public sealed class NuGetStatsService
         const int take = 100;
         var skip = 0;
         long totalDownloads = 0;
-        var packageIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        var packages = new Dictionary<string, long>(StringComparer.OrdinalIgnoreCase);
         int? reportedTotal = null;
 
         while (true)
@@ -48,11 +48,11 @@ public sealed class NuGetStatsService
                 var id = pkg.GetProperty("id").GetString();
                 if (string.IsNullOrEmpty(id))
                     continue;
-                if (!packageIds.Add(id))
+                var downloads = pkg.TryGetProperty("totalDownloads", out var dl) ? dl.GetInt64() : 0;
+                if (!packages.TryAdd(id, downloads))
                     continue;
 
-                if (pkg.TryGetProperty("totalDownloads", out var dl))
-                    totalDownloads += dl.GetInt64();
+                totalDownloads += downloads;
             }
 
             skip += take;
@@ -64,8 +64,9 @@ public sealed class NuGetStatsService
 
         var stats = new NuGetProfileStats
         {
-            PackageCount = packageIds.Count,
+            PackageCount = packages.Count,
             TotalDownloads = totalDownloads,
+            DownloadsByPackage = packages,
         };
         _logger.LogInformation(
             "NuGet profile: {Count} packages, {Downloads:N0} total downloads",

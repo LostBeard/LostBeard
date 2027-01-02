@@ -44,9 +44,7 @@ Everything is open source and free to use, and [all of it is on NuGet](https://w
 
 ![Monthly sponsorship: $5 of $500](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/funding-bar.svg)
 
-**Our hardware goal:** an AMD Ryzen AI Halo developer PC with 128 GB of memory shared by the CPU and GPU. It would let us run and test much larger AI models than our graphics cards can hold, and give us a newer AMD GPU to test on.
-
-![Hardware goal: $450 of $4,500](https://raw.githubusercontent.com/LostBeard/LostBeard/main/assets/hardware-funding-bar.svg)
+**Our hardware goal:** an AMD Ryzen AI Halo developer PC, about $4,500, with 128 GB of memory shared by the CPU and GPU. It would let us run and test much larger AI models than our graphics cards can hold, and give us a newer AMD GPU to test on.
 
 ### Donate with Crypto
 

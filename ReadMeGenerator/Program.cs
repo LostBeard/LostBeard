@@ -66,11 +66,6 @@ var fundingStats = await funding.GetMonthlyFundingStatsAsync();
 data.Monthly = fundingStats;
 await funding.WriteMonthlyFundingBarAsync(repoRoot, fundingStats);
 
-logger.LogInformation("Updating hardware funding bar...");
-var hardwareStats = await funding.GetHardwareFundingStatsAsync(repoRoot);
-data.Hardware = hardwareStats;
-await funding.WriteHardwareFundingBarAsync(repoRoot, hardwareStats);
-
 logger.LogInformation("Updating activity tracker...");
 var activity = sp.GetRequiredService<ActivityTrackerService>();
 await activity.WriteActivitySvgAsync(repoRoot);
